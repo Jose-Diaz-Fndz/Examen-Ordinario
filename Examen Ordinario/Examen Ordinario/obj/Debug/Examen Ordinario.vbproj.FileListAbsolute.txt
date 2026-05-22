@@ -1,0 +1,12 @@
+C:\Saúl 24815\Examen Ordinario\Examen Ordinario\bin\Debug\Examen Ordinario.exe.config
+C:\Saúl 24815\Examen Ordinario\Examen Ordinario\bin\Debug\Examen Ordinario.exe
+C:\Saúl 24815\Examen Ordinario\Examen Ordinario\bin\Debug\Examen Ordinario.pdb
+C:\Saúl 24815\Examen Ordinario\Examen Ordinario\bin\Debug\Examen Ordinario.xml
+C:\Saúl 24815\Examen Ordinario\Examen Ordinario\obj\Debug\Examen Ordinario.vbprojAssemblyReference.cache
+C:\Saúl 24815\Examen Ordinario\Examen Ordinario\obj\Debug\Examen_Ordinario.Form1.resources
+C:\Saúl 24815\Examen Ordinario\Examen Ordinario\obj\Debug\Examen_Ordinario.Resources.resources
+C:\Saúl 24815\Examen Ordinario\Examen Ordinario\obj\Debug\Examen Ordinario.vbproj.GenerateResource.cache
+C:\Saúl 24815\Examen Ordinario\Examen Ordinario\obj\Debug\Examen Ordinario.vbproj.CoreCompileInputs.cache
+C:\Saúl 24815\Examen Ordinario\Examen Ordinario\obj\Debug\Examen Ordinario.exe
+C:\Saúl 24815\Examen Ordinario\Examen Ordinario\obj\Debug\Examen Ordinario.xml
+C:\Saúl 24815\Examen Ordinario\Examen Ordinario\obj\Debug\Examen Ordinario.pdb
